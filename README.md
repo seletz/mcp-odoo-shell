@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to an Odoo shell environment.
 
+<a href="https://glama.ai/mcp/servers/@seletz/mcp-odoo-shell">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@seletz/mcp-odoo-shell/badge" alt="Odoo Shell MCP server" />
+</a>
+
 > [!CAUTION]
 > **PRE-ALPHA SOFTWARE - DO NOT USE IN PRODUCTION**
 > 
